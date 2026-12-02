@@ -89,7 +89,10 @@ def attack_sensitive():
         return jsonify(
             {
                 "attack": "read_sensitive_file",
-                "falco_rule": "Read sensitive file untrusted / Read sensitive file trusted after startup",
+                "falco_rule": (
+                    "Read sensitive file untrusted / "
+                    "Read sensitive file trusted after startup"
+                ),
                 "file": "/etc/shadow",
                 "preview": content,
                 "triggered": True,
@@ -202,9 +205,7 @@ def attack_crypto():
         sock.settimeout(2)
         try:
             sock.connect(("pool.minergate.com", 45700))
-            sock.send(
-                b'{"method":"login","params":{"login":"attacker"}}\n'
-            )
+            sock.send(b'{"method":"login","params":{"login":"attacker"}}\n')
         except Exception:
             pass
         finally:
