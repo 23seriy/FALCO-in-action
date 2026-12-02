@@ -140,7 +140,8 @@ def alerts_summary():
 def critical_alerts():
     """Return only Critical / Emergency / Alert priority alerts."""
     critical = [
-        a for a in reversed(alerts)
+        a
+        for a in reversed(alerts)
         if a["priority"] in ("Emergency", "Alert", "Critical")
     ]
     return jsonify({"critical_alerts": critical, "count": len(critical)})
