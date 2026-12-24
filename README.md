@@ -7,7 +7,7 @@ While [Kyverno](https://github.com/23seriy/kyverno-in-action) stops bad pods at 
 ![Falco](https://img.shields.io/badge/Falco-0.40+-00AEC7?logo=falco&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-1.32-326CE5?logo=kubernetes&logoColor=white)
 ![Minikube](https://img.shields.io/badge/Minikube-local-F7B93E?logo=kubernetes&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.15-3776AB?logo=python&logoColor=white)
 ![eBPF](https://img.shields.io/badge/eBPF-kernel-FF6600?logoColor=white)
 
 > 📝 **Read the full walkthrough on Medium:** *(link to be added after publishing)*
