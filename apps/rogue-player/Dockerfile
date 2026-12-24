@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # Intentionally runs as root — this is the "bad" container for the demo.
 # It needs root to read /etc/shadow, write to /usr/bin, etc.
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 LABEL org.opencontainers.image.title="rogue-player" \
       org.opencontainers.image.description="Attack simulation pod for Falco demo (intentionally insecure)" \
