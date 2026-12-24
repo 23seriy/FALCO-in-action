@@ -37,3 +37,31 @@ updates:
     open-pull-requests-limit: 5
     commit-message:
       prefix: "[deps] "
+
+  # Docker base images
+  - package-ecosystem: "docker"
+    directory: "/apps/arena-security-api"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: "[deps] "
+
+  - package-ecosystem: "docker"
+    directory: "/apps/rogue-player"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: "[deps] "
+
+  - package-ecosystem: "docker"
+    directory: "/apps/alert-dashboard"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: "[deps] "
